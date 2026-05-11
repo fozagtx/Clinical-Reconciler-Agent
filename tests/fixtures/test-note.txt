@@ -1,0 +1,25 @@
+Progress Note — 2026-04-12
+
+CC: Follow-up for type 2 diabetes and hypertension.
+
+HPI: 58 y/o male returns for 3-month follow-up. Patient reports
+fatigue and increased thirst over past 6 weeks. Reports good
+medication adherence with metformin 500mg BID, started last visit.
+
+Vitals: BP 152/94 (elevated, was 138/82 prior visit), HR 78, BMI 31.
+
+Labs (today): A1c 9.2% (up from 8.1%), eGFR 71, LDL 142.
+
+Assessment:
+1. Type 2 diabetes mellitus — uncontrolled. A1c worsening despite
+   metformin. Will add empagliflozin 10mg daily.
+2. Hypertension — uncontrolled. Will start lisinopril 10mg daily.
+3. Hyperlipidemia — newly identified. Will start atorvastatin 20mg.
+
+Plan:
+- Increase metformin to 1000mg BID
+- Start empagliflozin 10mg daily
+- Start lisinopril 10mg daily
+- Start atorvastatin 20mg daily
+- F/U 6 weeks for BP & A1c recheck
+- Goal: A1c < 7.5%, BP < 130/80

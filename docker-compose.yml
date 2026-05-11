@@ -1,0 +1,11 @@
+services:
+  agent:
+    build: .
+    ports:
+      - "8001:8001"
+    environment:
+      - PORT=8001
+      - GOOGLE_GENAI_USE_VERTEXAI=FALSE
+    env_file:
+      - .env
+    restart: unless-stopped

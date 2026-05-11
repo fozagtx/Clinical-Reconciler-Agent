@@ -1,0 +1,47 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:a06028c1-54f4-4a6e-9d89-5b52e37d8557",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "a06028c1-54f4-4a6e-9d89-5b52e37d8557",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/0c6a3334-6e8e-4f47-aeb7-9c4da61ab672"
+        },
+        "type": {
+          "text": "Progress note",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ]
+        },
+        "category": [
+          {
+            "text": "Clinical Note"
+          }
+        ],
+        "date": "2026-04-12T10:00:00Z",
+        "description": "Diabetes / HTN 3-month follow-up \u2014 seeded with intentional discrepancies for reconciliation testing",
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "title": "Progress Note 2026-04-12",
+              "data": "UHJvZ3Jlc3MgTm90ZSDigJQgMjAyNi0wNC0xMgoKQ0M6IEZvbGxvdy11cCBmb3IgdHlwZSAyIGRpYWJldGVzIGFuZCBoeXBlcnRlbnNpb24uCgpIUEk6IDU4IHkvbyBtYWxlIHJldHVybnMgZm9yIDMtbW9udGggZm9sbG93LXVwLiBQYXRpZW50IHJlcG9ydHMKZmF0aWd1ZSBhbmQgaW5jcmVhc2VkIHRoaXJzdCBvdmVyIHBhc3QgNiB3ZWVrcy4gUmVwb3J0cyBnb29kCm1lZGljYXRpb24gYWRoZXJlbmNlIHdpdGggbWV0Zm9ybWluIDUwMG1nIEJJRCwgc3RhcnRlZCBsYXN0IHZpc2l0LgoKVml0YWxzOiBCUCAxNTIvOTQgKGVsZXZhdGVkLCB3YXMgMTM4LzgyIHByaW9yIHZpc2l0KSwgSFIgNzgsIEJNSSAzMS4KCkxhYnMgKHRvZGF5KTogQTFjIDkuMiUgKHVwIGZyb20gOC4xJSksIGVHRlIgNzEsIExETCAxNDIuCgpBc3Nlc3NtZW50OgoxLiBUeXBlIDIgZGlhYmV0ZXMgbWVsbGl0dXMg4oCUIHVuY29udHJvbGxlZC4gQTFjIHdvcnNlbmluZyBkZXNwaXRlCiAgIG1ldGZvcm1pbi4gV2lsbCBhZGQgZW1wYWdsaWZsb3ppbiAxMG1nIGRhaWx5LgoyLiBIeXBlcnRlbnNpb24g4oCUIHVuY29udHJvbGxlZC4gV2lsbCBzdGFydCBsaXNpbm9wcmlsIDEwbWcgZGFpbHkuCjMuIEh5cGVybGlwaWRlbWlhIOKAlCBuZXdseSBpZGVudGlmaWVkLiBXaWxsIHN0YXJ0IGF0b3J2YXN0YXRpbiAyMG1nLgoKUGxhbjoKLSBJbmNyZWFzZSBtZXRmb3JtaW4gdG8gMTAwMG1nIEJJRAotIFN0YXJ0IGVtcGFnbGlmbG96aW4gMTBtZyBkYWlseQotIFN0YXJ0IGxpc2lub3ByaWwgMTBtZyBkYWlseQotIFN0YXJ0IGF0b3J2YXN0YXRpbiAyMG1nIGRhaWx5Ci0gRi9VIDYgd2Vla3MgZm9yIEJQICYgQTFjIHJlY2hlY2sKLSBHb2FsOiBBMWMgPCA3LjUlLCBCUCA8IDEzMC84MAo="
+            }
+          }
+        ]
+      },
+      "request": {
+        "method": "POST",
+        "url": "DocumentReference"
+      }
+    }
+  ]
+}
